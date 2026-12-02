@@ -41,7 +41,7 @@ export default function Breadcrumbs() {
   } else if (segments[0] === 'cap-canta-gallo') {
     crumbs.push({ label: 'CAP CANTA GALLO', to: '/cap-canta-gallo' });
   } else if (segments[0] === 'admin') {
-    crumbs.push({ label: 'Administrar / JSON', to: '/admin' });
+    crumbs.push({ label: 'Agrgar Municipios', to: '/admin' });
   }
 
   return (
