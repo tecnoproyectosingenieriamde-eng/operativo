@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sin conexión — Tecnoproyectos Ingeniería SAS</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: #f3f6fa;
+        color: #0f172a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 20px;
+        text-align: center;
+      }
+      .box {
+        max-width: 440px;
+        background: #ffffff;
+        border: 1px solid #dbe3ee;
+        border-radius: 12px;
+        padding: 28px 22px;
+      }
+      h1 {
+        color: #1a3c6d;
+        font-size: 1.35rem;
+        margin: 0 0 10px;
+      }
+      p {
+        color: #475569;
+        margin: 0 0 18px;
+      }
+      button {
+        background: #1a3c6d;
+        color: #ffffff;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 18px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>Sin conexión a internet</h1>
+      <p>No se puede cargar contenido nuevo o abrir carpetas de Google Drive en este momento. Verifica tu red e inténtalo de nuevo.</p>
+      <button type="button" onclick="window.location.reload()">Reintentar</button>
+    </div>
+  </body>
+</html>
