@@ -87,7 +87,7 @@ export default function Sidebar({ isOpen, onClose }) {
           }
         >
           <i className="fas fa-sliders-h" aria-hidden="true"></i>
-          <span>Administrar / JSON</span>
+          <span>Agregar Municipios</span>
         </NavLink>
       </nav>
     </aside>
