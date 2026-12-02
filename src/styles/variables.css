@@ -1,0 +1,33 @@
+:root {
+  /* Colores corporativos Tecnoproyectos Ingeniería SAS */
+  --color-primary: #1a3c6d;
+  --color-primary-dark: #11294b;
+  --color-primary-light: #e8eff8;
+  --color-accent: #0f5298;
+  --color-success: #059669;
+  --color-warning: #b45309;
+  --color-danger: #b91c1c;
+
+  /* Superficies y textos */
+  --bg-app: #f3f6fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f8fafc;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --border-color: #dbe3ee;
+
+  /* Dimensiones */
+  --sidebar-width: 260px;
+  --header-height: 76px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 14px 30px rgba(15, 23, 42, 0.14);
+
+  /* Tipografía */
+  --font-sans: 'Segoe UI', Roboto, Arial, sans-serif;
+}
