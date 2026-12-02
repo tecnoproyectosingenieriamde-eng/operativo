@@ -1,0 +1,135 @@
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-main-wrapper {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  padding-top: var(--header-height);
+  min-width: 0;
+}
+
+.app-content {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 24px 28px 48px;
+}
+
+.sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  z-index: 950;
+}
+
+.tp-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.tp-breadcrumbs__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tp-breadcrumbs__link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.tp-breadcrumbs__current {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.tp-breadcrumbs__sep {
+  font-size: 0.7rem;
+  opacity: 0.6;
+}
+
+.tp-page__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.tp-page__top-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tp-page__title {
+  margin: 0;
+  font-size: 1.65rem;
+  color: var(--color-primary);
+}
+
+.tp-page__subtitle {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.tp-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.tp-panel__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.tp-panel__title {
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+  color: var(--text-main);
+}
+
+.tp-detail-box {
+  background-color: var(--bg-surface);
+  border-left: 4px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.tp-not-found {
+  text-align: center;
+  padding: 64px 20px;
+}
+
+.tp-not-found__icon {
+  font-size: 3rem;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+@media (max-width: 900px) {
+  .app-main-wrapper {
+    margin-left: 0;
+  }
+
+  .app-content {
+    padding: 18px 16px 36px;
+  }
+}
