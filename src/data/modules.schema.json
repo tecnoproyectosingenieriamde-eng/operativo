@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tecnoproyectos Portal Administrativo Schema",
+  "type": "object",
+  "required": ["company", "modules", "capCantaGallo", "municipalities"],
+  "properties": {
+    "company": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 2 },
+        "shortName": { "type": "string" },
+        "logoUrl": { "type": "string" },
+        "sstPortalUrl": { "type": "string" },
+        "supportEmail": { "type": "string" }
+      }
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "link", "subModules"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "icon": { "type": "string" },
+          "accentColor": { "type": "string" },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "link": { "type": "string", "minLength": 1 },
+          "subModules": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "name", "link"],
+              "properties": {
+                "id": { "type": "string" },
+                "name": { "type": "string" },
+                "icon": { "type": "string" },
+                "type": { "type": "string" },
+                "link": { "type": "string" },
+                "description": { "type": "string" },
+                "tags": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "municipalities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "folders"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["activo", "pendiente"] },
+          "folders": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "name", "link", "available"],
+              "properties": {
+                "id": { "type": "string" },
+                "folderKey": { "type": "string" },
+                "name": { "type": "string" },
+                "displayLabel": { "type": "string" },
+                "icon": { "type": "string" },
+                "link": { "type": "string" },
+                "available": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
