@@ -1,0 +1,823 @@
+{
+  "company": {
+    "name": "Tecnoproyectos Ingeniería SAS",
+    "shortName": "Tecnoproyectos SAS",
+    "logoUrl": "https://static.wixstatic.com/media/d0ce54_5945f241b1534afeb1a98e9e645f4482~mv2.jpg",
+    "sstPortalUrl": "https://tecnoproyectos-sst.vercel.app/",
+    "supportEmail": "soporte@tecnoproyectos.com.co"
+  },
+  "modules": [
+    {
+      "id": "contabilidad",
+      "name": "Contabilidad",
+      "icon": "fas fa-calculator",
+      "accentColor": "#1a3c6d",
+      "category": "financiero",
+      "description": "Carpeta principal de contabilidad y control de obligaciones tributarias y pagos.",
+      "link": "https://drive.google.com/drive/folders/1DTgqnzb9yLAxDOTpYQ6d5Jprd-O1eoxu?usp=drive_link",
+      "linkType": "drive",
+      "subModules": [
+        {
+          "id": "pagos-de-ica",
+          "name": "Pagos de ICA",
+          "icon": "fas fa-file-invoice-dollar",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/1fj03BKhJUfNSmbG-bCpJRIrGMYcHGi0iITs2upTa3go/edit?usp=sharing",
+          "description": "Seguimiento y control de pagos del Impuesto de Industria y Comercio (ICA).",
+          "tags": ["contabilidad", "ica", "impuestos", "pagos", "sheets"]
+        }
+      ]
+    },
+    {
+      "id": "administrativo",
+      "name": "Administrativo",
+      "icon": "fas fa-building",
+      "accentColor": "#0f5298",
+      "category": "operativo",
+      "description": "Gestión administrativa general, consulta de informes, sedes, formatos y documentos.",
+      "link": "https://drive.google.com/drive/folders/1ghG_j-Ezr7a0fODbn6DIZYWtz8aPAj28?usp=drive_link",
+      "linkType": "drive",
+      "subModules": [
+        {
+          "id": "consultar-estado-de-informes",
+          "name": "Consultar Estado De Informes",
+          "icon": "fas fa-search-plus",
+          "type": "script",
+          "link": "https://script.google.com/macros/s/AKfycbwEAWrDGHW0o71qWJL-5nhaYExr53_fIVufVlBe-H7l31OJFeOfpqbEQ3OioZNCuh4RAA/exec",
+          "description": "Aplicación web en Google Apps Script para consultar el estado de informes.",
+          "tags": ["informes", "consulta", "apps script", "seguimiento"]
+        },
+        {
+          "id": "calamar",
+          "name": "Calamar",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a Calamar.",
+          "tags": ["calamar", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "magangue",
+          "name": "Magangué",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a Magangué.",
+          "tags": ["magangue", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "el-paso",
+          "name": "El Paso",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a El Paso.",
+          "tags": ["el paso", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "fundacion",
+          "name": "Fundación",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a Fundación.",
+          "tags": ["fundacion", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "curunmani",
+          "name": "Curunmaní",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a Curunmaní.",
+          "tags": ["curunmani", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "el-banco",
+          "name": "El Banco",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a El Banco.",
+          "tags": ["el banco", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "aracataca",
+          "name": "Aracataca",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a Aracataca.",
+          "tags": ["aracataca", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "ut-pueblo-bello",
+          "name": "UT Pueblo Bello",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a UT Pueblo Bello.",
+          "tags": ["ut pueblo bello", "union temporal", "sheets", "control"]
+        },
+        {
+          "id": "ut-villanueva",
+          "name": "UT Villanueva",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a UT Villanueva.",
+          "tags": ["ut villanueva", "union temporal", "sheets", "control"]
+        },
+        {
+          "id": "heliconia-sheet",
+          "name": "Heliconia",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a Heliconia.",
+          "tags": ["heliconia", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "san-francisco-sheet",
+          "name": "San Francisco",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a San Francisco.",
+          "tags": ["san francisco", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "donmatias-sheet",
+          "name": "Donmatías",
+          "icon": "fas fa-table",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Hoja de control administrativo correspondiente a Donmatías.",
+          "tags": ["donmatias", "municipio", "sheets", "control"]
+        },
+        {
+          "id": "estado-de-informes",
+          "name": "Estado de Informes",
+          "icon": "fas fa-chart-line",
+          "type": "sheets",
+          "link": "https://docs.google.com/spreadsheets/d/13NcLu4H8DbyWVQwHivjNPvVgJ9vnr0pfKQaQxeTWEAA/edit?usp=sharing",
+          "description": "Consolidado en Google Sheets del estado de informes.",
+          "tags": ["estado de informes", "informes", "sheets", "reportes"]
+        },
+        {
+          "id": "cap-canta-gallo",
+          "name": "CAP CANTA GALLO",
+          "icon": "fas fa-folder-open",
+          "type": "interno",
+          "link": "/cap-canta-gallo",
+          "description": "Acceso directo a DOCUMENTOS y FORMATOS de CAP CANTA GALLO.",
+          "tags": ["cap canta gallo", "documentos", "formatos", "interno"]
+        },
+        {
+          "id": "formatos",
+          "name": "FORMATOS",
+          "icon": "fas fa-clipboard-list",
+          "type": "drive",
+          "link": "https://drive.google.com/drive/folders/1DEtscYM-Z6un1ZGErixfFYCauJCWL3ki?usp=drive_link",
+          "description": "Carpeta en Google Drive con formatos administrativos oficiales.",
+          "tags": ["formatos", "plantillas", "drive", "administrativo"]
+        },
+        {
+          "id": "documentos",
+          "name": "DOCUMENTOS",
+          "icon": "fas fa-file-alt",
+          "type": "drive",
+          "link": "https://drive.google.com/drive/folders/1CiVDXXNZWFGB5uDNVUj1a10YDlpySzF6?usp=drive_link",
+          "description": "Carpeta en Google Drive con documentos oficiales y soportes.",
+          "tags": ["documentos", "archivos", "drive", "administrativo"]
+        }
+      ]
+    }
+  ],
+  "capCantaGallo": {
+    "title": "CAP CANTA GALLO",
+    "subtitle": "Seleccione el tipo de archivo que desea consultar",
+    "options": [
+      {
+        "id": "cap-documentos",
+        "title": "DOCUMENTOS",
+        "description": "Acceda a todos los documentos oficiales, contratos, actas y archivos relacionados con CAP CANTA GALLO.",
+        "icon": "fas fa-file-alt",
+        "link": "https://drive.google.com/drive/folders/1CiVDXXNZWFGB5uDNVUj1a10YDlpySzF6?usp=drive_link",
+        "color": "#2563eb"
+      },
+      {
+        "id": "cap-formatos",
+        "title": "FORMATOS",
+        "description": "Consulte y descargue los formatos necesarios para trámites y procesos administrativos.",
+        "icon": "fas fa-clipboard-list",
+        "link": "https://drive.google.com/drive/folders/1DEtscYM-Z6un1ZGErixfFYCauJCWL3ki?usp=drive_link",
+        "color": "#059669"
+      }
+    ]
+  },
+  "municipalities": [
+    {
+      "id": "donmatias",
+      "name": "Donmatías",
+      "status": "activo",
+      "folders": [
+        {
+          "id": "donmatias-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas donmatias",
+          "displayLabel": "Comunicados, oficios, actas (Donmatías)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "https://drive.google.com/drive/folders/1lfc4PGHT4MvzhmdpwbIsElZUx3knuwc-?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "donmatias-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos Donmatias",
+          "displayLabel": "Documentos (Donmatías)",
+          "icon": "fas fa-folder",
+          "link": "https://drive.google.com/drive/folders/13UK1CzPM5db8KH3s0V49SrSEox1dyp6z?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "donmatias-informes",
+          "folderKey": "informes",
+          "name": "Informes Donmatías",
+          "displayLabel": "Informes (Donmatías)",
+          "icon": "fas fa-file-contract",
+          "link": "https://drive.google.com/drive/folders/1kqFiMK9g2-ericKbsYFF_qTrz0l_YLLi?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "donmatias-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado Donmatías",
+          "displayLabel": "Soportes de Radicado (Donmatías)",
+          "icon": "fas fa-stamp",
+          "link": "https://drive.google.com/drive/folders/1GVW3Qr6BnEmdiEhg45nOLvYagcPzsnlB?usp=drive_link",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "heliconia",
+      "name": "Heliconia",
+      "status": "activo",
+      "folders": [
+        {
+          "id": "heliconia-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas Heliconia",
+          "displayLabel": "Comunicados, oficios, actas (Heliconia)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "https://drive.google.com/drive/folders/1KpMHrio_PB760eRs41L-90pFDSFJnYER?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "heliconia-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos Heliconia",
+          "displayLabel": "Documentos (Heliconia)",
+          "icon": "fas fa-folder",
+          "link": "https://drive.google.com/drive/folders/1445vK63DtKlStSqE7R6TuSRhGUZFz6u4?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "heliconia-informes",
+          "folderKey": "informes",
+          "name": "Informes Heliconia",
+          "displayLabel": "Informes (Heliconia)",
+          "icon": "fas fa-file-contract",
+          "link": "https://drive.google.com/drive/folders/1GJxo-HwUlEL65c-pg3XEWz_6VpNpGcWK?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "heliconia-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado Heliconia",
+          "displayLabel": "Soportes de Radicado (Heliconia)",
+          "icon": "fas fa-stamp",
+          "link": "https://drive.google.com/drive/folders/1CQ4lVEvbWneY364Rp1BLLF6DU7LkkxAW?usp=drive_link",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "san-francisco",
+      "name": "San Francisco",
+      "status": "activo",
+      "folders": [
+        {
+          "id": "san-francisco-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas San Francisco",
+          "displayLabel": "Comunicados, oficios, actas (San Francisco)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "https://drive.google.com/drive/folders/1jg744UtXvBcYSA8iBg3HLUURR_MXKzAm?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "san-francisco-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos San Francisco",
+          "displayLabel": "Documentos (San Francisco)",
+          "icon": "fas fa-folder",
+          "link": "https://drive.google.com/drive/folders/1tLqfZFE5kA-Lg0PtYTWrnB3pTlxxa3LA?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "san-francisco-informes",
+          "folderKey": "informes",
+          "name": "Informes San Francisco",
+          "displayLabel": "Informes (San Francisco)",
+          "icon": "fas fa-file-contract",
+          "link": "https://drive.google.com/drive/folders/1T_femqqY3CNTOkl0N1FEJI-gUi4NSNSn?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "san-francisco-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado San Francisco",
+          "displayLabel": "Soportes de Radicado (San Francisco)",
+          "icon": "fas fa-stamp",
+          "link": "https://drive.google.com/drive/folders/1O6ZxHok2NpINgu_H07Y4MipNhZtDhwVH?usp=drive_link",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "san-rafael",
+      "name": "San Rafael",
+      "status": "activo",
+      "folders": [
+        {
+          "id": "san-rafael-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas San Rafael",
+          "displayLabel": "Comunicados, oficios, actas (San Rafael)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "https://drive.google.com/drive/folders/1kRar2SL2yX1wur8nQCUmazXu5gCML6OQ?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "san-rafael-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos San Rafael",
+          "displayLabel": "Documentos (San Rafael)",
+          "icon": "fas fa-folder",
+          "link": "https://drive.google.com/drive/folders/1XZiXtGs0TcrgrhBeYlUJoSHpwKGaNiAP?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "san-rafael-informes",
+          "folderKey": "informes",
+          "name": "Informes San Rafael",
+          "displayLabel": "Informes (San Rafael)",
+          "icon": "fas fa-file-contract",
+          "link": "https://drive.google.com/drive/folders/16xoiB15BrdVFvYFUAn1qCz4oXDF7LHNx?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "san-rafael-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado San Rafael",
+          "displayLabel": "Soportes de Radicado (San Rafael)",
+          "icon": "fas fa-stamp",
+          "link": "https://drive.google.com/drive/folders/1B6T_ojSi9IflDeEiSyvn2agcq4iXz9mx?usp=drive_link",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "trinidad",
+      "name": "Trinidad",
+      "status": "activo",
+      "folders": [
+        {
+          "id": "trinidad-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas Trinidad",
+          "displayLabel": "Comunicados, oficios, actas (Trinidad)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "https://drive.google.com/drive/folders/1b_dC-pz8D0H-ZEXY9kcr5fVftatkaCvC?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "trinidad-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos Trinidad",
+          "displayLabel": "Documentos (Trinidad)",
+          "icon": "fas fa-folder",
+          "link": "https://drive.google.com/drive/folders/1putQPAK4BhefncahD-BK0eQZEHB-1WJE?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "trinidad-informes",
+          "folderKey": "informes",
+          "name": "Informes Trinidad",
+          "displayLabel": "Informes (Trinidad)",
+          "icon": "fas fa-file-contract",
+          "link": "https://drive.google.com/drive/folders/1m2l6X55DKHAkbCEsHXd1w-ZHYRnGhaTA?usp=drive_link",
+          "available": true
+        },
+        {
+          "id": "trinidad-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado Trinidad",
+          "displayLabel": "Soportes de Radicado (Trinidad)",
+          "icon": "fas fa-stamp",
+          "link": "https://drive.google.com/drive/folders/1i5swqQwY6z2vA8tLxgyJ_nrvXyTKiVSH?usp=drive_link",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "calamar",
+      "name": "Calamar",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "calamar-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas Calamar",
+          "displayLabel": "Comunicados, oficios, actas (Calamar)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "calamar-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos Calamar",
+          "displayLabel": "Documentos (Calamar)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "calamar-informes",
+          "folderKey": "informes",
+          "name": "Informes Calamar",
+          "displayLabel": "Informes (Calamar)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "calamar-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado Calamar",
+          "displayLabel": "Soportes de Radicado (Calamar)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "magangue",
+      "name": "Magangué",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "magangue-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas Magangué",
+          "displayLabel": "Comunicados, oficios, actas (Magangué)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "magangue-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos Magangué",
+          "displayLabel": "Documentos (Magangué)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "magangue-informes",
+          "folderKey": "informes",
+          "name": "Informes Magangué",
+          "displayLabel": "Informes (Magangué)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "magangue-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado Magangué",
+          "displayLabel": "Soportes de Radicado (Magangué)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "el-paso",
+      "name": "El Paso",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "el-paso-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas El Paso",
+          "displayLabel": "Comunicados, oficios, actas (El Paso)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "el-paso-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos El Paso",
+          "displayLabel": "Documentos (El Paso)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "el-paso-informes",
+          "folderKey": "informes",
+          "name": "Informes El Paso",
+          "displayLabel": "Informes (El Paso)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "el-paso-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado El Paso",
+          "displayLabel": "Soportes de Radicado (El Paso)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "fundacion",
+      "name": "Fundación",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "fundacion-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas Fundación",
+          "displayLabel": "Comunicados, oficios, actas (Fundación)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "fundacion-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos Fundación",
+          "displayLabel": "Documentos (Fundación)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "fundacion-informes",
+          "folderKey": "informes",
+          "name": "Informes Fundación",
+          "displayLabel": "Informes (Fundación)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "fundacion-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado Fundación",
+          "displayLabel": "Soportes de Radicado (Fundación)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "curunmani",
+      "name": "Curunmaní",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "curunmani-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas Curunmaní",
+          "displayLabel": "Comunicados, oficios, actas (Curunmaní)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "curunmani-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos Curunmaní",
+          "displayLabel": "Documentos (Curunmaní)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "curunmani-informes",
+          "folderKey": "informes",
+          "name": "Informes Curunmaní",
+          "displayLabel": "Informes (Curunmaní)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "curunmani-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado Curunmaní",
+          "displayLabel": "Soportes de Radicado (Curunmaní)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "el-banco",
+      "name": "El Banco",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "el-banco-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas El Banco",
+          "displayLabel": "Comunicados, oficios, actas (El Banco)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "el-banco-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos El Banco",
+          "displayLabel": "Documentos (El Banco)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "el-banco-informes",
+          "folderKey": "informes",
+          "name": "Informes El Banco",
+          "displayLabel": "Informes (El Banco)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "el-banco-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado El Banco",
+          "displayLabel": "Soportes de Radicado (El Banco)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "aracataca",
+      "name": "Aracataca",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "aracataca-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas Aracataca",
+          "displayLabel": "Comunicados, oficios, actas (Aracataca)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "aracataca-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos Aracataca",
+          "displayLabel": "Documentos (Aracataca)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "aracataca-informes",
+          "folderKey": "informes",
+          "name": "Informes Aracataca",
+          "displayLabel": "Informes (Aracataca)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "aracataca-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado Aracataca",
+          "displayLabel": "Soportes de Radicado (Aracataca)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "ut-pueblo-bello",
+      "name": "UT Pueblo Bello",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "ut-pueblo-bello-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas UT Pueblo Bello",
+          "displayLabel": "Comunicados, oficios, actas (UT Pueblo Bello)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "ut-pueblo-bello-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos UT Pueblo Bello",
+          "displayLabel": "Documentos (UT Pueblo Bello)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "ut-pueblo-bello-informes",
+          "folderKey": "informes",
+          "name": "Informes UT Pueblo Bello",
+          "displayLabel": "Informes (UT Pueblo Bello)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "ut-pueblo-bello-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado UT Pueblo Bello",
+          "displayLabel": "Soportes de Radicado (UT Pueblo Bello)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "ut-villanueva",
+      "name": "UT Villanueva",
+      "status": "pendiente",
+      "folders": [
+        {
+          "id": "ut-villanueva-comunicados",
+          "folderKey": "comunicados",
+          "name": "Comunicados,oficios,actas UT Villanueva",
+          "displayLabel": "Comunicados, oficios, actas (UT Villanueva)",
+          "icon": "fas fa-envelope-open-text",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "ut-villanueva-documentos",
+          "folderKey": "documentos",
+          "name": "Documentos UT Villanueva",
+          "displayLabel": "Documentos (UT Villanueva)",
+          "icon": "fas fa-folder",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "ut-villanueva-informes",
+          "folderKey": "informes",
+          "name": "Informes UT Villanueva",
+          "displayLabel": "Informes (UT Villanueva)",
+          "icon": "fas fa-file-contract",
+          "link": "",
+          "available": false
+        },
+        {
+          "id": "ut-villanueva-radicado",
+          "folderKey": "radicado",
+          "name": "Soportes de Radicado UT Villanueva",
+          "displayLabel": "Soportes de Radicado (UT Villanueva)",
+          "icon": "fas fa-stamp",
+          "link": "",
+          "available": false
+        }
+      ]
+    }
+  ]
+}
