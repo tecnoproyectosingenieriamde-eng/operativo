@@ -38,6 +38,27 @@ export default function AppLayout({ onOpenSearch }) {
           <Breadcrumbs />
           <Outlet />
         </main>
+
+        <footer
+          style={{
+            margin: '25px 28px 18px',
+            paddingTop: '15px',
+            borderTop: '1px solid #f1f5f9',
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: '8px'
+          }}
+        >
+          <span style={{ fontSize: '11px', color: '#64748b', fontWeight: '500' }}>
+            Powered by
+          </span>
+          <img
+            src="https://static.wixstatic.com/media/d0ce54_c999d1aa9976438a98b0f5b2157b7adc~mv2.png"
+            alt="Logo Desarrollador"
+            style={{ height: '24px', objectFit: 'contain' }}
+          />
+        </footer>
       </div>
     </div>
   );
