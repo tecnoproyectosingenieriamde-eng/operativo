@@ -30,7 +30,7 @@ export default function Header({ isSidebarOpen, onToggleSidebar, onOpenSearch })
         />
 
         <h1 className="tp-header__title">
-          TECNOPROYECTOS
+          Gestión Administrativa {company.name}
         </h1>
       </div>
 
