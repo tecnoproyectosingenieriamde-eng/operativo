@@ -7,7 +7,9 @@ export default function Header({ isSidebarOpen, onToggleSidebar, onOpenSearch })
   const { company } = portalData;
 
   const handleSupportClick = () => {
-    window.location.href = `mailto:${company.supportEmail}?subject=Soporte%20Portal%20Administrativo%20-%20${encodeURIComponent(company.name)}`;
+    const supportMessage = `Hola, necesito soporte con la aplicación de Gestión Administrativa ${company.name}.`;
+    const whatsappUrl = `https://wa.me/573052926015?text=${encodeURIComponent(supportMessage)}`;
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
   };
 
   return (
