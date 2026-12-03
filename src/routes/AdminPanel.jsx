@@ -156,11 +156,11 @@ export default function AdminPanel() {
         <div className="tp-page__top-actions">
           <button type="button" className="tp-btn tp-btn--primary" onClick={handleDownloadJson}>
             <i className="fas fa-download" aria-hidden="true"></i>
-            <span>Exportar modules.json</span>
+            <span>Descargar módulos</span>
           </button>
           <button type="button" className="tp-btn tp-btn--outline" onClick={resetToDefaultJson}>
             <i className="fas fa-undo" aria-hidden="true"></i>
-            <span>Restablecer JSON base</span>
+            <span>Restablecer</span>
           </button>
         </div>
       </div>
